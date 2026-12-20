@@ -8,10 +8,20 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 2. Print the character `'a'`.
 
 ## 🧾 Program
-print('T')
-print('a')
+```python
+ch1 = 'T'
+ch2 = 'a'
+print(ch1)
+print(ch2)
+```
+
 ## Output
+
+```text
 T
 a
+```
+
 ## Result
-Thus, the Python program to print the characters 'T' and 'a' using character literals (represented as single-character string literals of type str in Python) was successfully executed, and the output was verified.
+
+The Python program printing the character literals `'T'` and `'a'` was executed and verified successfully.
